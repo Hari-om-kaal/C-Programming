@@ -6,6 +6,7 @@ float num2;
 
 };
 
+
 int main(){
     union number s;
     printf("Enter value of num1:");
