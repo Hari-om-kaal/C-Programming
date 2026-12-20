@@ -13,6 +13,7 @@ int main(){
     printf(" value of num1: = %d\n",s.num1);
   
      printf("Enter value num2 :");
+
      scanf("%f",&s.num2);
      printf("the valuse of num2 = %.2f",s.num2);
 
