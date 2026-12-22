@@ -15,4 +15,5 @@ int main(){
     printf("Standard Deviation =%.2f",sd);
 
     return 0;
+
 }
