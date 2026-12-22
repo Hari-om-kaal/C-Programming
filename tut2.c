@@ -7,6 +7,7 @@ int main(){
     scanf("%f",&x2);
      printf("Enter x3");
     scanf("%f",&x3);
+
     mean = (x1+x2+x3)/3;
     printf("mean = %.2f\n",mean);
     variance =((x1-mean)*(x1-mean)+(x2-mean)*(x2-mean)+(x3-mean)*(x3-mean))/3;
