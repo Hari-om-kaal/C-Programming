@@ -5,6 +5,7 @@ void sq(){
   scanf("%d",&x);
     sqr=x*x;
     printf("sqr=%d",sqr);
+
 }
 int main(){
     sq();
