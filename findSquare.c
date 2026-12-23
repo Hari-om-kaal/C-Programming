@@ -10,4 +10,5 @@ int main(){
     sq();
 
     return 0;
+
 }
