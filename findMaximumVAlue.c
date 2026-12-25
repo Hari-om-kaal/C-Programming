@@ -7,6 +7,7 @@ int main(){
         for (int j = 0; j < 3; j++)
         {
             scanf("%d",&a[i][j]);
+
             
         }
     }
