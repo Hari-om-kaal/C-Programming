@@ -9,6 +9,7 @@ int main(){
    b[strcspn(b, "\n")] = '\0';
     strcat(a,b);
    printf("%s\n",a);
+
   
     return 0;
 }
